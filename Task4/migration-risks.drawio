@@ -1,0 +1,121 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/28.1.2 Chrome/138.0.7204.243 Electron/37.4.0 Safari/537.36" version="28.1.2">
+  <diagram name="Страница — 1" id="LQ9xK9f95AJCs7FHWCjv">
+    <mxGraphModel dx="1188" dy="708" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="Faq3RmERaUUzWv8DTu7R-1" value="" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="210" y="405.40999999999997" as="sourcePoint" />
+            <mxPoint x="1530" y="411" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Faq3RmERaUUzWv8DTu7R-2" value="Проблемы&lt;div&gt;работоспособности нового решения&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="1580" y="391" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="Faq3RmERaUUzWv8DTu7R-3" value="Персонал" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="1120" y="50" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="Faq3RmERaUUzWv8DTu7R-4" value="Интеграция" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="630" y="50" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="Faq3RmERaUUzWv8DTu7R-5" value="Программное обеспечение" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="540" y="720" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="Faq3RmERaUUzWv8DTu7R-6" value="Процессы" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="970" y="720" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="Faq3RmERaUUzWv8DTu7R-7" value="Инфраструктура" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="210" y="50" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="Faq3RmERaUUzWv8DTu7R-8" value="" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="1150" y="101" as="sourcePoint" />
+            <mxPoint x="1450" y="410" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Faq3RmERaUUzWv8DTu7R-9" value="" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="1010" y="711" as="sourcePoint" />
+            <mxPoint x="1310" y="410" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Faq3RmERaUUzWv8DTu7R-10" value="" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="670" y="101" as="sourcePoint" />
+            <mxPoint x="975" y="406" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Faq3RmERaUUzWv8DTu7R-11" value="" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="568" y="711" as="sourcePoint" />
+            <mxPoint x="835" y="406" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Faq3RmERaUUzWv8DTu7R-12" value="" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="240" y="101" as="sourcePoint" />
+            <mxPoint x="545" y="406" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Faq3RmERaUUzWv8DTu7R-13" value="Отсутствие опыта работы с микросервисами" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="1060" y="100" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="Faq3RmERaUUzWv8DTu7R-14" value="Слабые навыки DevOps" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="1080" y="160" width="100" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="Faq3RmERaUUzWv8DTu7R-15" value="Непрозрачность процессов из-за отсутствия документации" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="1045" y="210" width="210" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="Faq3RmERaUUzWv8DTu7R-17" value="Сопротивление изменениям" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="1210" y="260" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="Faq3RmERaUUzWv8DTu7R-18" value="Недостаточное обучение сотрудников новым технологиям" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="1160" y="320" width="200" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="Faq3RmERaUUzWv8DTu7R-19" value="Медленная аутентификация через централизованный сервис" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="490" y="110" width="195" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="Faq3RmERaUUzWv8DTu7R-20" value="Шифрование трафика TLS без оптимизации" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="575" y="190" width="170" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="Faq3RmERaUUzWv8DTu7R-21" value="Синхронная репликация БД вместо event-driven подхода" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="650" y="280" width="180" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="Faq3RmERaUUzWv8DTu7R-23" value="&lt;span style=&quot;background-color: rgb(255, 255, 255);&quot;&gt;медленные legacy-решения&lt;/span&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="730" y="350" width="180" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="Faq3RmERaUUzWv8DTu7R-24" value="Синхронные вызовы вместо асинхронных" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="430" y="630" width="185" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="Faq3RmERaUUzWv8DTu7R-26" value="немасштабируемые сервисы" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="535" y="550" width="150" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="Faq3RmERaUUzWv8DTu7R-27" value="Слишком мелкие микросервисы («nanoservices»), увеличивающие накладные расходы" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="460" y="460" width="310" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="Faq3RmERaUUzWv8DTu7R-28" value="Отсутствие изоляции сервисов в отдельных контейнерах" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="30" y="110" width="220" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="Faq3RmERaUUzWv8DTu7R-29" value="Использование общей БД вместо изолированных баз для каждого сервиса" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="120" y="220" width="250" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="Faq3RmERaUUzWv8DTu7R-30" value="Недостаточная оптимизация запросов к распределенным БД (например, отсутствие кэширования Redis)" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="140" y="340" width="330" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="Faq3RmERaUUzWv8DTu7R-31" value="Отсутствие поэтапного перехода («big bang» вместо strangler fig pattern)" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="985" y="450" width="270" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="Faq3RmERaUUzWv8DTu7R-32" value="Неправильная оценка сроков и ресурсов" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="1019" y="530" width="150" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="Faq3RmERaUUzWv8DTu7R-33" value="Нет единой системы логирования (например, ELK-стек не настроен)" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="880" y="600" width="220" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="Faq3RmERaUUzWv8DTu7R-34" value="Игнорирование метрик производительности (например, latency, error rate)" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="830" y="670" width="170" height="30" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
